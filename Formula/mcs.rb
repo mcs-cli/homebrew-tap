@@ -1,9 +1,9 @@
 class Mcs < Formula
   desc "Configure Claude Code with MCP servers, plugins, skills, and hooks"
   homepage "https://github.com/mcs-cli/mcs"
-  url "https://github.com/mcs-cli/mcs/releases/download/2026.10.31/mcs-2026.10.31-macos-universal.tar.gz"
-  sha256 "669ef17c61ec7e38e1363e3b1091fa1140d3bcf32ed9e8bb9e401c5d82214634"
-  version "2026.10.31"
+  url "https://github.com/mcs-cli/mcs/releases/download/2026.11.27/mcs-2026.11.27-macos-universal.tar.gz"
+  sha256 "9f1c413f142598ced87acacb80fabfaa38636ce6b3d05528158c6c2bcf872081"
+  version "2026.11.27"
   license "MIT"
 
   def install
